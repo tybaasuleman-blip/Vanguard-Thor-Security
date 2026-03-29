@@ -1,0 +1,10 @@
+setup.py
+api/__init__.py
+core/__init__.py
+core/locator.py
+tools/__init__.py
+tools/thor_mcp.py
+vanguard_thor.egg-info/PKG-INFO
+vanguard_thor.egg-info/SOURCES.txt
+vanguard_thor.egg-info/dependency_links.txt
+vanguard_thor.egg-info/top_level.txt
